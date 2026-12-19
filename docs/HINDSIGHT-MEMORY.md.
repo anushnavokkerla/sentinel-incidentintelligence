@@ -1,0 +1,34 @@
+Hindsight Memory Integration
+
+Overview
+
+SENTINEL uses Hindsight memory to retrieve relevant historical incident information and support continuous learning.
+
+Memory Workflow
+
+1. Recall
+
+- Retrieve relevant historical incidents.
+- Compare current incidents with past records.
+- Identify similarities and contradictions.
+
+2. Retain
+
+- Store verified incident outcomes.
+- Preserve root causes and successful resolutions.
+- Prevent unverified incidents from entering trusted memory.
+
+3. Reflect
+
+- Use historical knowledge to improve future investigations.
+- Identify recurring operational patterns.
+
+Human Verification
+
+Human approval is required before an incident outcome is treated as verified.
+
+Unverified outcomes must not be retained as trusted learning.
+
+Important
+
+Demo and synthetic incidents must remain clearly labelled as synthetic.
