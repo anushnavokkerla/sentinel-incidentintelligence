@@ -1,0 +1,6 @@
+{
+  "name": "SENTINEL",
+  "description": "AI-powered incident intelligence platform with historical memory, contradiction detection, evidence-based investigation, and continuous learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
