@@ -58,3 +58,24 @@ Open **Investigate Incident** and select any preset:
 2. **Scenario 2 — Repeated Incident (Memory-Assisted)**: `api-gateway` HTTP 502 spike matching verified incident `INC-2404` and reusing its proven keep-alive alignment and `preStop` drain evidence.
 3. **Scenario 3 — Contradiction Detection**: Production `orders-db` connection pool exhaustion at `93%` DB CPU compared against Staging incident `INC-2401` (`32%` DB CPU). Flags the Staging pool-size fix as `Not applicable` and warns against worsening the outage.
 4. **Scenario 4 — Continuous Learning**: Verify any investigation as `Verified Success` or `Verified Failure` to trigger Hindsight `Retain` and immediately watch subsequent investigations and `Reflect` analytics incorporate the confirmed lesson.
+
+🚀 Live Demo
+
+Try SENTINEL here: "Open Live Application" (https://sentinel-6011.ai.studio/)
+
+👥 Team HEXORA
+
+Team Member| Role
+Anushna Vokkerla| UI Development, Frontend Integration & Deployment
+Devayani| Hindsight Memory Integration
+Pranathi| AI Investigation Engine
+
+
+🎥 Project Walkthrough
+
+"Watch the 2-Minute SENTINEL Demo" (https://drive.google.com/file/d/1PgoOoSikLJPhTNXBs9hph1kFdIjvoA_O/view?usp=drivesdk)
+
+💡 Project Tagline
+
+Every incident teaches. Every resolution makes the system smarter.
+
